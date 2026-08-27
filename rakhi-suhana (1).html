@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Rakhi Suhana!</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Nunito:wght@400;700;800;900&display=swap');
+
+:root {
+  --saffron: #FF6B00;
+  --red: #C0392B;
+  --gold: #D4A017;
+  --cream: #FFF8E7;
+  --maroon: #800020;
+  --gold2: #F5C518;
+  --bg: #0f0500;
+}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;}
+body{background:var(--bg);font-family:'Nunito',sans-serif;overflow-x:hidden;}
+
+/* ── THEME GIFS ── */
+.theme-gif{display:block;margin:14px auto;border-radius:18px;border:2px solid rgba(212,160,23,.35);box-shadow:0 0 24px rgba(212,160,23,.25);max-width:100%;height:auto;}
+.hero-gif{width:min(220px,60vw);}
+.card-gif{width:min(230px,70vw);margin:16px auto 4px;}
+.puja-gif{width:min(140px,45vw);}
+.sweets-gif{width:min(200px,60vw);}
+.emo-gif{width:min(240px,70vw);}
+.gift-gif{width:min(150px,45vw);margin:0 auto 26px;}
+
+/* ── PETALS ── */
+#petalLayer{position:fixed;inset:0;z-index:1;pointer-events:none;overflow:hidden;}
+.petal{position:absolute;top:-30px;border-radius:50% 0 50% 0;opacity:.75;animation:petalFall linear forwards;}
+@keyframes petalFall{0%{transform:translateY(0) rotate(0) translateX(0);opacity:.8}50%{transform:translateY(50vh) rotate(200deg) translateX(25px);opacity:.5}100%{transform:translateY(110vh) rotate(380deg) translateX(-15px);opacity:0}}
+
+/* ── SECTION BASE ── */
+section{position:relative;z-index:5;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:70px 20px;}
+
+/* ── THREAD ── */
+.thread{width:100%;max-width:520px;height:5px;background:linear-gradient(90deg,transparent,var(--saffron),var(--gold),var(--red),var(--gold),var(--saffron),transparent);border-radius:3px;box-shadow:0 0 16px var(--saffron);margin:0 auto;}
+
+/* ── HERO ── */
+#hero{background:linear-gradient(180deg,#0f0500,#1e0800,#0f0500);text-align:center;gap:20px;}
+.hero-tag{font-family:'Playfair Display',serif;font-size:clamp(11px,2.5vw,14px);letter-spacing:5px;color:var(--saffron);text-transform:uppercase;}
+.hero-title{font-family:'Playfair Display',serif;font-size:clamp(40px,11vw,90px);font-weight:900;line-height:1.05;background:linear-gradient(135deg,var(--gold2),var(--saffron),var(--red),var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.hero-sub{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(14px,3vw,19px);color:rgba(255,248,231,.75);max-width:400px;text-align:center;}
+
+/* ── ANIMATED RAKHI ILLUSTRATION ── */
+.rakhi-art{width:180px;height:180px;position:relative;margin:10px auto;}
+.rakhi-circle{width:140px;height:140px;border-radius:50%;border:6px solid var(--gold);position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);box-shadow:0 0 20px rgba(212,160,23,.5),inset 0 0 20px rgba(212,160,23,.1);animation:rakhiPulse 2s ease-in-out infinite;}
+.rakhi-inner{width:80px;height:80px;border-radius:50%;border:3px solid var(--saffron);position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);animation:rakhiPulse 2s ease-in-out infinite reverse;}
+.rakhi-center{width:30px;height:30px;border-radius:50%;background:radial-gradient(var(--gold2),var(--saffron));position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);box-shadow:0 0 12px var(--saffron);}
+.rakhi-petal{width:20px;height:38px;border-radius:50%;position:absolute;top:50%;left:50%;transform-origin:bottom center;background:linear-gradient(180deg,var(--gold),var(--saffron));opacity:.85;}
+.rakhi-string{width:6px;height:60px;background:linear-gradient(180deg,var(--red),var(--maroon));border-radius:3px;position:absolute;bottom:-5px;left:50%;transform:translateX(-50%);}
+.rakhi-knot{width:18px;height:12px;border-radius:50%;background:var(--gold);position:absolute;bottom:50px;left:50%;transform:translateX(-50%);}
+@keyframes rakhiPulse{0%,100%{box-shadow:0 0 20px rgba(212,160,23,.5)}50%{box-shadow:0 0 35px rgba(212,160,23,.9)}}
+
+.scroll-hint{color:var(--gold);font-size:13px;letter-spacing:2px;font-weight:700;animation:bounce 2s infinite;}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+/* ── CARDS ── */
+.card{background:rgba(255,107,0,.055);border:1px solid rgba(212,160,23,.28);border-radius:24px;padding:36px 30px;max-width:560px;width:100%;backdrop-filter:blur(14px);box-shadow:0 0 50px rgba(212,160,23,.07);position:relative;overflow:hidden;}
+.card::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at top left,rgba(255,107,0,.07),transparent 65%);pointer-events:none;}
+.card-tag{display:inline-block;padding:5px 16px;border-radius:30px;background:linear-gradient(135deg,var(--saffron),var(--red));color:#fff;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:16px;}
+.card-title{font-family:'Playfair Display',serif;font-size:clamp(20px,4vw,28px);color:var(--cream);margin-bottom:14px;line-height:1.3;}
+.card-text{color:rgba(255,248,231,.82);font-size:clamp(14px,2.5vw,16px);line-height:1.85;margin-bottom:24px;}
+.card-art{width:100%;border-radius:16px;overflow:hidden;background:rgba(20,5,0,.6);border:2px solid rgba(212,160,23,.25);margin-bottom:12px;display:flex;align-items:center;justify-content:center;min-height:160px;}
+
+/* ── DOLL SCENE ── */
+.doll-scene{position:relative;width:220px;height:180px;margin:0 auto;}
+.doll-body{width:50px;height:80px;background:linear-gradient(180deg,#ffb3c1,#ff6b9d);border-radius:25px 25px 15px 15px;position:absolute;bottom:20px;left:50%;transform:translateX(-50%);}
+.doll-head{width:44px;height:44px;border-radius:50%;background:#ffd6b8;border:2px solid #ffb380;position:absolute;bottom:90px;left:50%;transform:translateX(-50%);box-shadow:0 0 8px rgba(255,107,0,.3);}
+.doll-hair{width:46px;height:24px;background:#3d1c00;border-radius:23px 23px 0 0;position:absolute;bottom:118px;left:50%;transform:translateX(-50%);}
+/* Crazy makeup CSS */
+.doll-lipstick{width:16px;height:6px;background:#ff0000;border-radius:3px;position:absolute;bottom:97px;left:50%;transform:translateX(-65%);box-shadow:0 0 4px #ff0000;}
+.doll-blush-l{width:12px;height:8px;border-radius:50%;background:rgba(255,0,128,.5);position:absolute;bottom:104px;left:calc(50% - 22px);}
+.doll-blush-r{width:12px;height:8px;border-radius:50%;background:rgba(255,0,128,.5);position:absolute;bottom:104px;left:calc(50% + 10px);}
+.doll-eye-l{width:8px;height:5px;background:#000080;border-radius:50%;position:absolute;bottom:112px;left:calc(50% - 14px);}
+.doll-eye-r{width:8px;height:5px;background:#000080;border-radius:50%;position:absolute;bottom:112px;left:calc(50% + 6px);}
+/* Bhaiya */
+.bhaiya{position:absolute;right:0;bottom:20px;display:flex;flex-direction:column;align-items:center;}
+.bh-body{width:42px;height:70px;background:linear-gradient(180deg,#4a90d9,#2c5282);border-radius:21px 21px 12px 12px;}
+.bh-head{width:38px;height:38px;border-radius:50%;background:#ffd6b8;border:2px solid #ffb380;margin-bottom:2px;}
+.bh-hair{width:40px;height:18px;background:#1a0a00;border-radius:20px 20px 0 0;margin-bottom:-2px;}
+/* Brush */
+.brush{width:4px;height:28px;background:#8B4513;position:absolute;right:38px;bottom:65px;transform:rotate(30deg);border-radius:2px;}
+.brush::after{content:'';width:8px;height:10px;background:var(--red);border-radius:2px;position:absolute;top:-8px;left:-2px;}
+.laugh-bubble{position:absolute;top:0;right:0;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px 12px 0 12px;padding:6px 10px;font-size:12px;color:#fff;font-weight:800;}
+
+/* ── GHOST SCENE ── */
+.ghost-scene{position:relative;width:220px;height:180px;margin:0 auto;}
+.ghost{position:absolute;right:20px;top:10px;animation:ghostFloat 3s ease-in-out infinite;}
+.ghost-body{width:60px;height:70px;background:rgba(200,200,255,.15);border-radius:30px 30px 0 0;border:2px solid rgba(200,200,255,.3);position:relative;}
+.ghost-eyes{display:flex;gap:12px;justify-content:center;padding-top:20px;}
+.ghost-eye{width:10px;height:12px;background:#fff;border-radius:50%;position:relative;}
+.ghost-eye::after{content:'';width:5px;height:6px;background:#333;border-radius:50%;position:absolute;top:3px;left:2px;}
+.ghost-mouth{width:20px;height:10px;border-radius:0 0 10px 10px;background:rgba(255,255,255,.5);margin:4px auto 0;}
+.ghost-bottom{display:flex;justify-content:center;gap:0;}
+.ghost-wave{width:20px;height:16px;border-radius:0 0 50% 50%;background:rgba(200,200,255,.15);border:2px solid rgba(200,200,255,.3);border-top:none;}
+.ghost-tag{position:absolute;top:15px;right:85px;background:rgba(212,160,23,.15);border:1px solid rgba(212,160,23,.3);border-radius:8px;padding:4px 8px;font-size:11px;color:var(--gold);font-weight:800;}
+
+/* Suhana crying */
+.suhana{position:absolute;left:10px;bottom:15px;display:flex;flex-direction:column;align-items:center;}
+.s-body{width:40px;height:65px;background:linear-gradient(180deg,#ff6eb4,#c084fc);border-radius:20px 20px 10px 10px;}
+.s-head{width:36px;height:36px;border-radius:50%;background:#ffd6b8;border:2px solid #ffb380;margin-bottom:2px;}
+.s-hair{width:38px;height:18px;background:#3d1c00;border-radius:18px 18px 0 0;margin-bottom:-2px;}
+.tear{width:4px;height:8px;background:#4fc3f7;border-radius:50%;position:absolute;animation:tearDrop 1.5s ease-in infinite;}
+.tear1{right:-4px;top:40px;animation-delay:0s;}
+.tear2{right:-2px;top:40px;animation-delay:.5s;}
+@keyframes tearDrop{0%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(18px)}}
+@keyframes ghostFloat{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-12px) rotate(3deg)}}
+
+/* ── PUJA SECTION ── */
+#puja{background:linear-gradient(180deg,#0f0500,#1e0600,#0f0500);}
+.sec-title{font-family:'Playfair Display',serif;font-size:clamp(26px,6vw,44px);font-weight:900;color:var(--gold);text-align:center;margin-bottom:8px;text-shadow:0 0 24px rgba(212,160,23,.5);}
+.sec-sub{font-family:'Playfair Display',serif;font-style:italic;color:rgba(255,248,231,.65);font-size:clamp(14px,2.5vw,17px);text-align:center;margin-bottom:28px;}
+
+/* Thali */
+.thali-wrap{width:clamp(220px,55vw,320px);height:clamp(220px,55vw,320px);position:relative;margin:0 auto 28px;}
+.thali{width:100%;height:100%;border-radius:50%;background:radial-gradient(circle at 40% 35%,#e8c84a,#b8860b 60%,#8B6914);box-shadow:0 0 40px rgba(212,160,23,.5),inset 0 0 30px rgba(0,0,0,.3);border:4px solid var(--gold);}
+.thali-rim{position:absolute;inset:8px;border-radius:50%;border:3px solid rgba(212,160,23,.4);}
+/* Items on thali */
+.thali-item{position:absolute;}
+/* Diya */
+.diya-flame{width:12px;height:20px;background:linear-gradient(180deg,#fff176,#ffb300,#e65100);border-radius:50% 50% 20% 20%;animation:flameDance .6s ease-in-out infinite alternate;}
+@keyframes flameDance{0%{transform:scaleX(1) skewX(-5deg)}100%{transform:scaleX(1.2) skewX(5deg)}}
+.diya-body{width:30px;height:14px;background:linear-gradient(180deg,#8B6914,#5D4037);border-radius:0 0 15px 15px;position:relative;}
+.diya-body::after{content:'';width:16px;height:6px;background:#ffcc02;border-radius:50%;position:absolute;top:-3px;left:50%;transform:translateX(-50%);}
+
+/* Kumkum bowl */
+.kumkum{width:28px;height:16px;border-radius:0 0 14px 14px;background:linear-gradient(180deg,var(--red),#8B0000);border:2px solid #c0392b;}
+.kumkum::before{content:'';width:28px;height:8px;border-radius:50%;background:var(--red);position:absolute;top:-4px;left:-2px;}
+
+/* Flowers */
+.flower{width:32px;height:32px;position:relative;}
+.flower-petal{width:10px;height:16px;background:linear-gradient(180deg,#FF9800,#FF5722);border-radius:50%;position:absolute;top:50%;left:50%;transform-origin:bottom center;opacity:.9;}
+.flower-center{width:10px;height:10px;border-radius:50%;background:var(--gold2);position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:2;}
+
+/* Roli */
+.roli-plate{width:24px;height:24px;border-radius:50%;background:var(--maroon);border:2px solid var(--red);display:flex;align-items:center;justify-content:center;}
+.roli-dot{width:10px;height:10px;border-radius:50%;background:var(--red);box-shadow:0 0 6px var(--red);}
+
+/* Coconut */
+.coconut{width:30px;height:28px;border-radius:50% 50% 40% 40%;background:linear-gradient(135deg,#795548,#4E342E);border:2px solid #3E2723;position:relative;overflow:hidden;}
+.coconut::after{content:'';width:10px;height:10px;border-radius:50%;background:#bcaaa4;position:absolute;top:4px;left:50%;transform:translateX(-50%);}
+
+/* Sweets on thali */
+.sweet-on-thali{width:22px;height:18px;border-radius:4px;}
+
+/* Incense */
+.agarbatti{width:2px;height:40px;background:linear-gradient(180deg,rgba(255,200,50,.0),#8B6914);border-radius:1px;position:relative;}
+.agarbatti-smoke{position:absolute;top:-4px;left:-3px;width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.15);animation:smokeRise 2s ease-in infinite;}
+@keyframes smokeRise{0%{transform:translateY(0) scale(1);opacity:.4}100%{transform:translateY(-24px) scale(2.5);opacity:0}}
+
+.diya-row{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-top:20px;}
+.diya-card{background:rgba(212,160,23,.08);border:1px solid rgba(212,160,23,.2);border-radius:14px;padding:16px;text-align:center;min-width:90px;}
+.diya-label{font-size:12px;color:var(--gold);font-weight:700;margin-top:8px;letter-spacing:1px;}
+
+/* ── SWEETS GRID ── */
+#sweets{background:linear-gradient(180deg,#0f0500,#180400,#0f0500);}
+.sweets-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:460px;width:100%;margin:20px 0;}
+.sweet-card{background:rgba(255,107,0,.07);border:1px solid rgba(212,160,23,.22);border-radius:16px;padding:16px;text-align:center;}
+.sweet-art{width:80px;height:80px;margin:0 auto 10px;position:relative;}
+.sweet-name{color:var(--gold);font-weight:800;font-size:13px;letter-spacing:1px;}
+.sweet-note{color:rgba(255,248,231,.55);font-size:11px;margin-top:3px;}
+
+/* Ladoo */
+.ladoo{width:70px;height:70px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFD700,#FFA500 50%,#FF8C00);box-shadow:0 4px 14px rgba(255,165,0,.4),inset -5px -5px 15px rgba(0,0,0,.2);position:relative;animation:ladooBounce 2s ease-in-out infinite;}
+.ladoo::after{content:'';position:absolute;top:15px;left:20px;width:18px;height:10px;border-radius:50%;background:rgba(255,255,255,.2);}
+@keyframes ladooBounce{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-6px) scale(1.05)}}
+.ladoo-top{width:20px;height:10px;border-radius:50%;background:rgba(255,200,0,.5);position:absolute;top:-4px;left:50%;transform:translateX(-50%);}
+
+/* Barfi */
+.barfi-wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;}
+.barfi-piece{width:22px;height:22px;background:linear-gradient(135deg,#fff9f0,#f5e6d0);border:1px solid rgba(212,160,23,.3);border-radius:3px;position:relative;}
+.barfi-piece::after{content:'';position:absolute;top:4px;left:4px;width:6px;height:6px;border-radius:50%;background:rgba(212,160,23,.4);}
+
+/* Gulab Jamun */
+.gj-wrap{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;}
+.gj{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#8B4513,#5D2E0C);box-shadow:0 2px 6px rgba(0,0,0,.3);animation:gjFloat 2.5s ease-in-out infinite;}
+.gj:nth-child(2){animation-delay:.4s;}
+.gj:nth-child(3){animation-delay:.8s;}
+@keyframes gjFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+
+/* Jalebi */
+.jalebi{position:relative;width:70px;height:70px;}
+.jalebi-spiral{position:absolute;border-radius:50%;border:6px solid transparent;}
+.j1{width:70px;height:70px;top:0;left:0;border-top-color:#FF8C00;border-right-color:#FF8C00;animation:jalebiSpin 4s linear infinite;}
+.j2{width:50px;height:50px;top:10px;left:10px;border-bottom-color:#FFA500;border-left-color:#FFA500;animation:jalebiSpin 3s linear infinite reverse;}
+.j3{width:30px;height:30px;top:20px;left:20px;border-top-color:#FFD700;border-right-color:#FFD700;animation:jalebiSpin 2s linear infinite;}
+@keyframes jalebiSpin{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}
+
+/* ── EMOTIONAL ── */
+#emotional{background:linear-gradient(180deg,#0f0500,#200400,#0f0500);}
+.emo-card{background:rgba(192,57,43,.07);border:1px solid rgba(192,57,43,.28);border-radius:24px;padding:36px 30px;max-width:540px;width:100%;text-align:center;}
+.emo-title{font-family:'Playfair Display',serif;font-size:clamp(21px,4.5vw,32px);color:var(--cream);margin-bottom:14px;line-height:1.35;}
+.emo-text{color:rgba(255,248,231,.83);font-size:clamp(14px,2.5vw,16px);line-height:1.9;font-style:italic;}
+.quote-line{width:60px;height:3px;background:linear-gradient(90deg,var(--saffron),var(--gold));border-radius:2px;margin:18px auto;}
+
+/* Sibling art */
+.siblings-art{display:flex;align-items:flex-end;justify-content:center;gap:18px;margin:20px auto;width:180px;}
+.sibling{display:flex;flex-direction:column;align-items:center;}
+.sib-head{width:36px;height:36px;border-radius:50%;background:#ffd6b8;border:2px solid #ffb380;margin-bottom:2px;}
+.sib-hair-b{width:38px;height:18px;background:#1a0a00;border-radius:18px 18px 0 0;margin-bottom:-2px;}
+.sib-hair-g{width:38px;height:20px;background:#3d1c00;border-radius:18px 18px 0 0;margin-bottom:-2px;}
+.sib-body-b{width:40px;height:60px;background:linear-gradient(180deg,#4a90d9,#2c5282);border-radius:20px 20px 10px 10px;}
+.sib-body-g{width:38px;height:55px;background:linear-gradient(180deg,#ff6eb4,#c084fc);border-radius:19px 19px 10px 10px;}
+.heart-between{color:var(--red);font-size:24px;margin-bottom:20px;animation:heartbeat 1.2s ease-in-out infinite;}
+@keyframes heartbeat{0%,100%{transform:scale(1)}14%{transform:scale(1.2)}28%{transform:scale(1)}42%{transform:scale(1.15)}70%{transform:scale(1)}}
+
+/* ── GIFT ── */
+#gift{background:linear-gradient(180deg,#0f0500,#080200,#000);text-align:center;}
+.gift-title{font-family:'Playfair Display',serif;font-size:clamp(26px,5.5vw,40px);font-weight:900;color:var(--gold);margin-bottom:8px;text-shadow:0 0 20px rgba(212,160,23,.5);}
+.gift-hint{color:rgba(255,248,231,.55);font-size:14px;margin-bottom:44px;font-style:italic;}
+
+.gift-wrap{position:relative;width:200px;height:230px;margin:0 auto 50px;cursor:pointer;transition:transform .2s;}
+.gift-wrap:hover{transform:scale(1.04);}
+.g-body{position:absolute;bottom:0;width:200px;height:160px;background:linear-gradient(135deg,var(--red),var(--maroon));border-radius:8px;border:3px solid var(--gold);box-shadow:0 0 30px rgba(212,160,23,.3),inset 0 0 20px rgba(0,0,0,.3);}
+.g-rv{position:absolute;top:0;left:50%;transform:translateX(-50%);width:24px;height:100%;background:linear-gradient(135deg,var(--gold),var(--gold2));}
+.g-rh{position:absolute;top:50%;left:0;transform:translateY(-50%);width:100%;height:24px;background:linear-gradient(135deg,var(--gold),var(--gold2));}
+.g-lid{position:absolute;top:0;left:-5px;width:210px;height:74px;background:linear-gradient(135deg,var(--saffron),var(--red));border-radius:8px;border:3px solid var(--gold);box-shadow:0 0 20px rgba(212,160,23,.3);transform-origin:top center;transition:transform .65s cubic-bezier(.4,0,.2,1);z-index:5;}
+.g-lid-rv{position:absolute;top:0;left:50%;transform:translateX(-50%);width:24px;height:100%;background:linear-gradient(135deg,var(--gold),var(--gold2));}
+.g-bow{position:absolute;top:-22px;left:50%;transform:translateX(-50%);z-index:6;transition:opacity .4s;}
+.bow-l,.bow-r{position:absolute;width:40px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--saffron),var(--red));border:2px solid var(--gold);}
+.bow-l{left:-34px;transform:rotate(-30deg);}
+.bow-r{right:-34px;transform:rotate(30deg);}
+.bow-c{position:absolute;width:18px;height:18px;background:var(--gold);border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);z-index:7;}
+.lid-1{transform:rotate(-28deg) translateY(-10px)!important;}
+.lid-2{transform:rotate(-65deg) translateY(-22px)!important;}
+.lid-3{transform:rotate(-115deg) translateY(-35px)!important;}
+.click-badge{position:absolute;bottom:-40px;left:50%;transform:translateX(-50%);background:rgba(212,160,23,.13);border:1px solid rgba(212,160,23,.28);border-radius:30px;padding:7px 20px;color:var(--gold);font-size:13px;font-weight:700;white-space:nowrap;}
+
+/* ── FLASH ── */
+#flashReveal{display:none;position:fixed;inset:0;z-index:300;background:#000;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:30px;}
+#flashReveal.show{display:flex;}
+.flash-text{font-family:'Playfair Display',serif;font-size:clamp(30px,8vw,70px);font-weight:900;color:#fff;line-height:1.2;opacity:0;}
+.flash-sub{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(16px,3.5vw,28px);color:var(--gold);margin-top:14px;opacity:0;}
+.flash-sub2{font-size:clamp(13px,2.5vw,18px);color:rgba(255,248,231,.7);margin-top:10px;opacity:0;line-height:1.6;}
+.close-flash{margin-top:32px;padding:13px 36px;border-radius:50px;border:2px solid var(--gold);background:transparent;color:var(--gold);font-family:'Playfair Display',serif;font-size:16px;cursor:pointer;opacity:0;transition:all .3s;}
+.close-flash:hover{background:var(--gold);color:#000;}
+@keyframes flashBg{0%{background:#fff}15%{background:#000}28%{background:#fff}40%{background:#000}55%{background:rgba(255,107,0,.8)}70%{background:#000}100%{background:#000}}
+@keyframes flashIn{0%{opacity:0;transform:scale(.4);filter:blur(14px)}35%{opacity:1;transform:scale(1.18);filter:blur(0)}55%{opacity:.4;transform:scale(.97)}75%{opacity:1;transform:scale(1.08)}90%{opacity:.8}100%{opacity:1;transform:scale(1)}}
+
+/* ── FOOTER ── */
+#footer{min-height:30vh;background:linear-gradient(180deg,#000,#0f0500);text-align:center;padding:60px 20px 40px;gap:20px;}
+.footer-title{font-family:'Playfair Display',serif;font-size:clamp(20px,4.5vw,34px);color:var(--gold);}
+.footer-name{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(15px,3vw,22px);color:var(--saffron);}
+.divider{width:100%;max-width:500px;display:flex;align-items:center;gap:14px;margin:8px auto;}
+.divider-line{flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);}
+.divider-dot{width:6px;height:6px;border-radius:50%;background:var(--saffron);}
+
+/* SCROLL FADE */
+.fade-in{opacity:0;transform:translateY(40px);transition:opacity .75s ease,transform .75s ease;}
+.fade-in.visible{opacity:1;transform:translateY(0);}
+
+@media(max-width:480px){
+  .card,.emo-card{padding:22px 14px;}
+  .sweets-grid{gap:10px;}
+  .thali-wrap{width:200px;height:200px;}
+}
+</style>
+</head>
+<body>
+
+<div id="petalLayer"></div>
+
+<!-- FLASH -->
+<div id="flashReveal">
+  <div class="flash-text" id="fT">MAIN HI GIFT HUN</div>
+  <div class="flash-sub" id="fS">— Tera Bhaiya, Utsav</div>
+  <div class="flash-sub2" id="fS2">Aur koi gift nahi chahiye tha na? 😏<br>Love you, Suhana.</div>
+  <button class="close-flash" id="fBtn" onclick="closeFlash()">Aww Bhaiya! 🥹</button>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="thread"></div>
+  <p class="hero-tag">Utsav ki taraf se — Suhana ke liye</p>
+  <h1 class="hero-title">Happy<br>Rakhi,<br>Suhana</h1>
+  <p class="hero-sub">"Teri burai karna mera haq hai,<br>teri taraf khada rehna meri fitrat."</p>
+
+  <img class="theme-gif hero-gif" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExeWx3bm1lZ3RpZzYwZTRlcm5pMnY5ejNzajE5M2hweGd1a3JjOHQ1YiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lIBIqz07184USsZBAi/giphy.gif" alt="Happy Raksha Bandhan animated gif">
+
+  <!-- CSS Rakhi -->
+  <div class="rakhi-art">
+    <div class="rakhi-circle"></div>
+    <div class="rakhi-inner"></div>
+    <!-- 8 petals -->
+    <div class="rakhi-petal" style="transform:translate(-50%,-100%) rotate(0deg)"></div>
+    <div class="rakhi-petal" style="transform:translate(-50%,-100%) rotate(45deg)"></div>
+    <div class="rakhi-petal" style="transform:translate(-50%,-100%) rotate(90deg)"></div>
+    <div class="rakhi-petal" style="transform:translate(-50%,-100%) rotate(135deg)"></div>
+    <div class="rakhi-petal" style="transform:translate(-50%,-100%) rotate(180deg)"></div>
+    <div class="rakhi-petal" style="transform:translate(-50%,-100%) rotate(225deg)"></div>
+    <div class="rakhi-petal" style="transform:translate(-50%,-100%) rotate(270deg)"></div>
+    <div class="rakhi-petal" style="transform:translate(-50%,-100%) rotate(315deg)"></div>
+    <div class="rakhi-center"></div>
+    <div class="rakhi-string"></div>
+    <div class="rakhi-knot"></div>
+  </div>
+
+  <div class="thread" style="margin-top:10px;margin-bottom:22px;"></div>
+  <p class="scroll-hint">Scroll karo neeche</p>
+</section>
+
+<!-- MOMENT 1 -->
+<section>
+  <div class="card fade-in">
+    <span class="card-tag">Yaad Hai? — Memory #1</span>
+    <h2 class="card-title">Teri Doll Ka Makeover</h2>
+    <p class="card-text">
+      Tu ghar pe apni doll bhool ke gayi. Main akela tha. Bored tha.<br><br>
+      Tune socha hoga doll bilkul safe hogi — <strong>galat socha.</strong><br><br>
+      Jab tu wapas aayi, teri doll ka naya look ready tha — lipstick, kajal, full salon treatment.<br>Mujhe aaj bhi us masterpiece pe proud feel hota hai.
+    </p>
+    <img class="theme-gif card-gif" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNGg0cjA3OHVoMTA1ajVudjBvMXNyNW5vNmQzZXRiZTFlZ2syejVteiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/WFqchK1fYg4MBgmWPk/giphy.gif" alt="Mischievous plotting gif">
+    <!-- CSS Doll Scene -->
+    <div class="card-art" style="padding:20px;">
+      <div class="doll-scene">
+        <div class="laugh-bubble">Masterpiece!</div>
+        <!-- Doll -->
+        <div class="doll-hair"></div>
+        <div class="doll-head">
+          <div class="doll-blush-l"></div>
+          <div class="doll-blush-r"></div>
+          <div class="doll-eye-l"></div>
+          <div class="doll-eye-r"></div>
+          <div class="doll-lipstick"></div>
+        </div>
+        <div class="doll-body"></div>
+        <!-- Bhaiya -->
+        <div class="bhaiya">
+          <div class="bh-hair"></div>
+          <div class="bh-head"></div>
+          <div class="bh-body"></div>
+        </div>
+        <div class="brush"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MOMENT 2 -->
+<section>
+  <div class="card fade-in">
+    <span class="card-tag">Classic — Memory #2</span>
+    <h2 class="card-title">Ragha... Bhootni!</h2>
+    <p class="card-text">
+      Teri dost ka naam leke tujhe chidana — mera sabse pasandida sport tha.<br><br>
+      "Ragha bhootni, Ragha bhootni..." — aur tu instantly fire ho jaati thi.<br><br>
+      Aansuon tak ki naubat aa jaati thi. Aur main? <strong>Khushi se pagal.</strong>
+    </p>
+    <img class="theme-gif card-gif" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExaW1vajY3NmlqN210aW14cjlpcDl0djEwMDhqM2Ewa3l2ZG4xczJxMyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8mtmIaIbGseogt3sWG/giphy.gif" alt="Laughing hard gif">
+    <!-- CSS Ghost Scene -->
+    <div class="card-art" style="padding:20px;">
+      <div class="ghost-scene">
+        <div class="ghost-tag">"Ragha Bhootni"</div>
+        <!-- Ghost -->
+        <div class="ghost">
+          <div class="ghost-body">
+            <div class="ghost-eyes">
+              <div class="ghost-eye"></div>
+              <div class="ghost-eye"></div>
+            </div>
+            <div class="ghost-mouth"></div>
+          </div>
+          <div class="ghost-bottom">
+            <div class="ghost-wave"></div>
+            <div class="ghost-wave"></div>
+            <div class="ghost-wave"></div>
+          </div>
+        </div>
+        <!-- Suhana crying -->
+        <div class="suhana">
+          <div class="s-hair"></div>
+          <div class="s-head" style="position:relative;">
+            <div class="tear tear1"></div>
+            <div class="tear tear2"></div>
+          </div>
+          <div class="s-body"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PUJA THALI -->
+<section id="puja">
+  <div class="fade-in" style="text-align:center;width:100%;max-width:560px;">
+    <h2 class="sec-title">Aaj Ka Din Khaas Hai</h2>
+    <p class="sec-sub">Bhaiya ki lambi umar ke liye pooja</p>
+
+    <img class="theme-gif puja-gif" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXhhZXlid3kyazJtYzUyYWY0aGJldTduc2JieXMyenI5MjByeDlobyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/h6Vl5MtG4h9R0k7ZDw/giphy.gif" alt="Diya lamp animated gif">
+
+    <!-- CSS Puja Thali -->
+    <div class="thali-wrap">
+      <div class="thali"></div>
+      <div class="thali-rim"></div>
+      <!-- Diya top-center -->
+      <div class="thali-item" style="top:18%;left:50%;transform:translateX(-50%);">
+        <div style="display:flex;flex-direction:column;align-items:center;">
+          <div class="diya-flame" style="margin-bottom:2px;"></div>
+          <div class="diya-body"></div>
+        </div>
+      </div>
+      <!-- Kumkum left -->
+      <div class="thali-item" style="top:40%;left:18%;">
+        <div class="kumkum" style="position:relative;"></div>
+      </div>
+      <!-- Roli right -->
+      <div class="thali-item" style="top:40%;right:18%;">
+        <div class="roli-plate"><div class="roli-dot"></div></div>
+      </div>
+      <!-- Flowers bottom-left -->
+      <div class="thali-item" style="bottom:22%;left:22%;">
+        <div class="flower">
+          <div class="flower-petal" style="transform:translate(-50%,-100%) rotate(0deg);background:linear-gradient(180deg,#FF9800,#FF5722);"></div>
+          <div class="flower-petal" style="transform:translate(-50%,-100%) rotate(72deg);background:linear-gradient(180deg,#FFC107,#FF9800);"></div>
+          <div class="flower-petal" style="transform:translate(-50%,-100%) rotate(144deg);background:linear-gradient(180deg,#FF5722,#E91E63);"></div>
+          <div class="flower-petal" style="transform:translate(-50%,-100%) rotate(216deg);background:linear-gradient(180deg,#E91E63,#9C27B0);"></div>
+          <div class="flower-petal" style="transform:translate(-50%,-100%) rotate(288deg);background:linear-gradient(180deg,#FF9800,#FF5722);"></div>
+          <div class="flower-center"></div>
+        </div>
+      </div>
+      <!-- Coconut bottom-right -->
+      <div class="thali-item" style="bottom:22%;right:22%;">
+        <div class="coconut"></div>
+      </div>
+      <!-- Agarbatti far right -->
+      <div class="thali-item" style="top:15%;right:15%;display:flex;gap:6px;">
+        <div class="agarbatti"><div class="agarbatti-smoke"></div></div>
+        <div class="agarbatti" style="height:32px;"><div class="agarbatti-smoke" style="animation-delay:.7s;"></div></div>
+      </div>
+    </div>
+
+    <div class="divider"><div class="divider-line"></div><div class="divider-dot"></div><div class="divider-line"></div></div>
+    <div class="diya-row">
+      <div class="diya-card">
+        <div style="display:flex;flex-direction:column;align-items:center;">
+          <div class="diya-flame"></div>
+          <div class="diya-body" style="width:36px;height:16px;"></div>
+        </div>
+        <div class="diya-label">Diya</div>
+      </div>
+      <div class="diya-card">
+        <div class="flower" style="width:42px;height:42px;margin:0 auto;">
+          <div class="flower-petal" style="transform:translate(-50%,-100%) rotate(0deg);"></div>
+          <div class="flower-petal" style="transform:translate(-50%,-100%) rotate(72deg);"></div>
+          <div class="flower-petal" style="transform:translate(-50%,-100%) rotate(144deg);"></div>
+          <div class="flower-petal" style="transform:translate(-50%,-100%) rotate(216deg);"></div>
+          <div class="flower-petal" style="transform:translate(-50%,-100%) rotate(288deg);"></div>
+          <div class="flower-center"></div>
+        </div>
+        <div class="diya-label">Phool</div>
+      </div>
+      <div class="diya-card">
+        <div class="roli-plate" style="width:36px;height:36px;margin:0 auto;"><div class="roli-dot" style="width:14px;height:14px;"></div></div>
+        <div class="diya-label">Roli</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SWEETS -->
+<section id="sweets">
+  <div class="fade-in" style="text-align:center;width:100%;max-width:480px;">
+    <h2 class="sec-title" style="color:var(--saffron);">Meetha Toh Banta Hai!</h2>
+    <p class="sec-sub">Suhana ke liye special</p>
+    <img class="theme-gif sweets-gif" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMWwwZnVqNmhudHEwZmw4ZjJzazRndjcxd3ZsYnc4aTB0bmhtd2xsbCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ilfFu2Al1licaMiqyO/200.gif" alt="Gulab jamun Indian sweets gif">
+    <div class="sweets-grid">
+      <!-- Ladoo -->
+      <div class="sweet-card">
+        <div class="sweet-art">
+          <div class="ladoo"><div class="ladoo-top"></div></div>
+        </div>
+        <div class="sweet-name">Ladoo</div>
+        <div class="sweet-note">Classic choice</div>
+      </div>
+      <!-- Barfi -->
+      <div class="sweet-card">
+        <div class="sweet-art" style="display:flex;align-items:center;justify-content:center;">
+          <div class="barfi-wrap">
+            <div class="barfi-piece"></div><div class="barfi-piece" style="background:linear-gradient(135deg,#ffe0b2,#ffcc80);"></div><div class="barfi-piece"></div>
+            <div class="barfi-piece" style="background:linear-gradient(135deg,#ffcc80,#ffb74d);"></div><div class="barfi-piece"></div><div class="barfi-piece" style="background:linear-gradient(135deg,#ffe0b2,#ffcc80);"></div>
+            <div class="barfi-piece"></div><div class="barfi-piece" style="background:linear-gradient(135deg,#ffcc80,#ffb74d);"></div><div class="barfi-piece"></div>
+          </div>
+        </div>
+        <div class="sweet-name">Barfi</div>
+        <div class="sweet-note">Tu jaisi meethi</div>
+      </div>
+      <!-- Gulab Jamun -->
+      <div class="sweet-card">
+        <div class="sweet-art" style="display:flex;align-items:center;justify-content:center;">
+          <div class="gj-wrap">
+            <div class="gj"></div>
+            <div class="gj"></div>
+            <div class="gj"></div>
+          </div>
+        </div>
+        <div class="sweet-name">Gulab Jamun</div>
+        <div class="sweet-note">Har baar favourite</div>
+      </div>
+      <!-- Jalebi -->
+      <div class="sweet-card">
+        <div class="sweet-art" style="display:flex;align-items:center;justify-content:center;">
+          <div class="jalebi">
+            <div class="jalebi-spiral j1"></div>
+            <div class="jalebi-spiral j2"></div>
+            <div class="jalebi-spiral j3"></div>
+          </div>
+        </div>
+        <div class="sweet-name">Jalebi</div>
+        <div class="sweet-note">Zindagi jaisi</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EMOTIONAL -->
+<section id="emotional">
+  <div class="emo-card fade-in">
+    <h2 class="emo-title">Tu Door Hai, Par Dil Mein Hai</h2>
+    <div class="quote-line"></div>
+    <img class="theme-gif emo-gif" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExeWx3bm1lZ3RpZzYwZTRlcm5pMnY5ejNzajE5M2hweGd1a3JjOHQ1YiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/jsHZ6OqkXlm9Wh05AJ/giphy.gif" alt="Brother sister hug Raksha Bandhan gif">
+    <!-- CSS Siblings art -->
+    <div class="siblings-art">
+      <div class="sibling">
+        <div class="sib-hair-b"></div>
+        <div class="sib-head"></div>
+        <div class="sib-body-b"></div>
+      </div>
+      <div class="heart-between">♥</div>
+      <div class="sibling">
+        <div class="sib-hair-g"></div>
+        <div class="sib-head"></div>
+        <div class="sib-body-g"></div>
+      </div>
+    </div>
+    <p class="emo-text">
+      Pehle roz milte the, ladte the, rulata tha tujhe —<br>phir bhi tu mere saath rehti thi.<br><br>
+      Ab tu door hai. Baatein kam ho gayi hain.<br><br>
+      Par sun — distance se rishte nahi badalte.<br>Tu aaj bhi meri sabse favourite behn hai.<br><br>
+      Yeh baat main sirf Rakhi pe nahi kehta — yeh sach hai.
+    </p>
+    <div class="quote-line"></div>
+  </div>
+</section>
+
+<!-- GIFT -->
+<section id="gift">
+  <h2 class="gift-title fade-in">Ek Gift Hai Tere Liye</h2>
+  <p class="gift-hint fade-in">Box pe teen baar click kar...</p>
+  <img class="theme-gif gift-gif fade-in" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGk0ZmxvYTZnaXlpd2J3MGNlYjV4NjhnbDZxcnZvbWY3NHNjaDI2NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VYY7C51OdREkrvPLwI/giphy.gif" alt="Surprise gift box gif">
+  <div class="gift-wrap fade-in" id="giftBox" onclick="openGift()">
+    <div class="g-bow" id="gBow"><div class="bow-l"></div><div class="bow-r"></div><div class="bow-c"></div></div>
+    <div class="g-lid" id="gLid"><div class="g-lid-rv"></div></div>
+    <div class="g-body"><div class="g-rv"></div><div class="g-rh"></div></div>
+    <div class="click-badge" id="cBadge">Click kar mujhe!</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<section id="footer">
+  <div class="thread"></div>
+  <h2 class="footer-title">Happy Rakhi, Suhana</h2>
+  <p class="footer-name">— Tera Bhaiya, Utsav</p>
+  <div class="thread"></div>
+</section>
+
+<script>
+// PETALS
+const pc=['#FF6B00','#C0392B','#D4A017','#FF8C00','#E74C3C','#F39C12','#E67E22'];
+function spawnPetal(){
+  const p=document.createElement('div');p.className='petal';
+  const sz=10+Math.random()*14;
+  p.style.cssText=`left:${Math.random()*100}vw;width:${sz}px;height:${sz}px;background:${pc[Math.floor(Math.random()*pc.length)]};border-radius:${Math.random()>.5?'50% 0 50% 0':'50%'};animation-duration:${6+Math.random()*6}s;`;
+  document.getElementById('petalLayer').appendChild(p);
+  setTimeout(()=>p.remove(),13000);
+}
+setInterval(spawnPetal,350);
+for(let i=0;i<10;i++) setTimeout(spawnPetal,i*150);
+
+// SCROLL FADE
+const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');}),{threshold:.12});
+document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
+
+// GIFT
+let clicks=0;
+function openGift(){
+  clicks++;
+  const lid=document.getElementById('gLid'),badge=document.getElementById('cBadge'),bow=document.getElementById('gBow');
+  if(clicks===1){lid.classList.add('lid-1');badge.textContent='Aur ek baar...';bow.style.transform='translateX(-50%) translateY(-6px)';}
+  else if(clicks===2){lid.classList.remove('lid-1');lid.classList.add('lid-2');badge.textContent='Ek aur...';bow.style.opacity='.4';}
+  else if(clicks>=3){lid.classList.remove('lid-2');lid.classList.add('lid-3');badge.textContent='';bow.style.opacity='0';document.getElementById('giftBox').style.pointerEvents='none';setTimeout(triggerFlash,700);}
+}
+function triggerFlash(){
+  const r=document.getElementById('flashReveal');r.classList.add('show');r.style.animation='flashBg 1.2s ease forwards';
+  setTimeout(()=>{const t=document.getElementById('fT');t.style.animation='flashIn 1s ease forwards';t.style.opacity='1';},400);
+  setTimeout(()=>{const s=document.getElementById('fS');s.style.animation='flashIn .8s ease forwards';s.style.opacity='1';},1000);
+  setTimeout(()=>{document.getElementById('fS2').style.cssText='opacity:1;transition:opacity .6s;';},1500);
+  setTimeout(()=>{document.getElementById('fBtn').style.opacity='1';},2000);
+}
+function closeFlash(){document.getElementById('flashReveal').classList.remove('show');}
+</script>
+</body>
+</html>
